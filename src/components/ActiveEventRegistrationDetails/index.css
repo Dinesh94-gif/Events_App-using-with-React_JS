@@ -1,0 +1,106 @@
+/* Write your CSS here */
+.no-active-event-description {
+  color: #64748b;
+  align-self: flex-start;
+  font-size: 24px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 600;
+  margin-left: 16px;
+  margin-right: 16px;
+  line-height: 1.75;
+  margin: 0px;
+  margin-top: 64px;
+}
+
+.registrations-closed-img {
+  width: 80%;
+  max-width: 393px;
+}
+
+.registrations-closed-title {
+  color: #323f4b;
+  font-size: 24px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0px;
+  margin-top: 40px;
+}
+
+.registrations-closed-description {
+  color: #475569;
+  font-size: 18px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.7;
+  margin: 0px;
+  margin-top: 16px;
+}
+
+.events-regestered-img {
+  width: 80%;
+  max-width: 100px;
+}
+
+.regestered-title {
+  color: #323f4b;
+  font-size: 24px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0px;
+  margin-top: 40px;
+}
+
+.view-container {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.events-register-img {
+  width: 90%;
+  max-width: 460px;
+}
+
+.register-description {
+  color: #64748b;
+  margin: 0px;
+  margin-top: 48px;
+  font-size: 18px;
+  font-family: 'Roboto';
+  text-align: center;
+  line-height: 1.5;
+}
+
+.register-here-btn {
+  background-color: #0967d2;
+  color: #ffffff;
+  width: 90%;
+  font-size: 16px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  margin-top: 48px;
+  line-height: 1.5;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.registration-status-container {
+  background-color: #ffffff;
+  width: 40%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

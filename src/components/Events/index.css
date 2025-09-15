@@ -1,0 +1,33 @@
+/* Write your CSS here */
+.events-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0px;
+  margin-bottom: 0px;
+}
+
+.events-container {
+  background-color: #3a4b63;
+  display: flex;
+  align-items: flex-start;
+}
+
+.events-content {
+  overflow-y: auto;
+  width: 60%;
+  height: 100vh;
+  padding-left: 48px;
+  padding-right: 4px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.heading {
+  color: #f8fafc;
+  font-size: 32px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  margin: 0px;
+  margin-bottom: 48px;
+  line-height: 1.2px;
+}

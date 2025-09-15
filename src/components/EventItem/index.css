@@ -1,0 +1,39 @@
+/* Write your CSS here */
+.event-item {
+  width: 90%;
+  margin-bottom: 32px;
+  margin-right: 24px;
+  list-style: none;
+}
+
+@media screen and (min-width: 768px) {
+  .event-item {
+    width: 45%;
+  }
+}
+
+.event-btn {
+  background: transparent;
+  border: none;
+  padding: 0px;
+  outline: none;
+  cursor: none;
+}
+
+.event-image {
+  width: 100%;
+  max-width: 460px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+}
+
+.active {
+  border: 2px solid #2dd4bf;
+  border-radius: 10px;
+}
+
+.name {
+  color: #f8fafc;
+  font-size: 24px;
+  font-family: 'Roboto';
+}
